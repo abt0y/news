@@ -1,84 +1,163 @@
-A latency-aware lightweight machine learning framework for intrusion detection in IoT <b>network</b> traffic - https://www.google.com/url?rct=j&sa=t&url=https://www.nature.com/articles/s41598-026-84391-5&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw01giUjQj8a7D-d7fNrNxwt
-AI Slop and the Fragile Human Ego - Oz Arab Media - https://www.google.com/url?rct=j&sa=t&url=https://ozarab.media/ai-slop-and-the-fragile-human-ego/%3Futm_source%3Drss%26utm_medium%3Drss%26utm_campaign%3Dai-slop-and-the-fragile-human-ego&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw3hSUA6I2BDiMlj3rj7CKqf
-“The extinction of mankind… That really puts a dampener on Christmas festivities” | PC Pro - https://www.google.com/url?rct=j&sa=t&url=https://www.pressreader.com/uk/pc-pro/20270101/283897350076356&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw2GnHly4Jy73FJ2KYeGAe49
-What Is a Transformer in AI? Attention and Layers, Explained | MLQ.ai - https://www.google.com/url?rct=j&sa=t&url=https://mlq.ai/glossary/transformer/&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw3TZuyMmHZxuFciyBOTuseY
-ParaTTT Explained: 7.3x Faster Test-Time Training Layers | explainx.ai Blog - https://www.google.com/url?rct=j&sa=t&url=https://explainx.ai/blog/parattt-liquid-ai-mit-csail-test-time-training-7-3x-faster-gated-deltanet-december-2026&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw3PHDfw6EJ6swvTHrvRNgji
-Activation Function: ReLU, Sigmoid, GELU Explained with Examples | MLQ.ai - https://www.google.com/url?rct=j&sa=t&url=https://mlq.ai/glossary/activation-function/&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw1U6rm6OWt2Krok3PIl9tiB
-A 300-Year Journey to Find Universal Laws of Human Thought - Seoul Economic Daily - https://www.google.com/url?rct=j&sa=t&url=https://en.sedaily.com/culture/2026/12/20/a-300-year-journey-to-find-universal-laws-of-human-thought&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw1mLIym0u4x2Qhv8BQeVn0f
-Simple 3D body cues shape human social judgments and improve AI predictions - https://www.google.com/url?rct=j&sa=t&url=https://techxplore.com/news/2026-12-simple-3d-body-cues-human.html&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw2ACPpGEuvgZ0doybKCjriH
-Machine Learning Quickly Reoptimized Simulated Hub <b>Networks</b> After Flow Changes - https://www.google.com/url?rct=j&sa=t&url=https://bioengineer.org/machine-learning-quickly-reoptimized-simulated-hub-networks-after-flow-changes/&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw2rIvPjN5EB0gQmEvSEf93g
-Same weights, different zoom: Ermon outlines cross-scale <b>neural</b>-<b>network</b> research - Digg - https://www.google.com/url?rct=j&sa=t&url=https://digg.com/ai/unlnep4h&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw1gUJ1L9GEDdC9v5CxLxNhP
-3,882 skills in one library, installable one at a time via GitHub CLI - https://www.opensourceprojects.dev/post/agentic-awesome-skills
-MIT-style license for everyone except Anthropic, with TDM rights reserved - https://www.opensourceprojects.dev/post/mitnc
-Run macOS and Linux VMs on Apple silicon to test against betas - https://www.opensourceprojects.dev/post/virtualbuddy
-A distributed file system built for AI training and inference workloads - https://www.opensourceprojects.dev/post/3fs
-run AI agents across multiple desktops from one terminal - https://www.opensourceprojects.dev/post/noca
-An open-source AI voice studio that runs on your laptop, desktop, or phone - https://www.opensourceprojects.dev/post/voicestudio
-Self-hosted music streaming server with a web UI and mobile support - https://www.opensourceprojects.dev/post/navidrome
-Letting AI run wild is sowing the seeds of humanity’s destruction - https://www.scmp.com/opinion/world-opinion/article/3378622/letting-ai-run-wild-sowing-seeds-humanitys-destruction
-US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China - https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal
-In India, astrology apps have overtaken dating apps, with a boost from AI - https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/
-‘Dune’ director says ‘there’s no AI in the film’ - https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/
-US Senate passes new chip export controls - https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
-Timothée Chalamet closes SNL with a plea for AI guardrails - https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/
-TechCrunch Mobility: From a beer run to a driverless truck business - https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/
-Should we ban <b>AI</b> intimacy? | ABC <b>News</b> Daily podcast - YouTube - https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DFXcaKvy5quU&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw3IuFZiFmGiwSS_EW_MqUM2
-US Senate passes chip export controls amid Nvidia scandal - Al Jazeera - https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw1NWFwdzP49UOXyh5cNMyh0
-60 Minutes Transcript: Singapore, the U.S., China and Nvidia <b>AI</b> chips - CBS <b>News</b> - https://www.google.com/url?rct=j&sa=t&url=https://www.cbsnews.com/news/singapore-the-us-china-and-nvidia-ai-chips-60-minutes-transcript/&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw3bnS347-3rI1XyefrHLqbA
-Microsoft's Nadella warns <b>AI</b> cyberattacks threaten to impose 'permanent tax' on global economy - https://www.google.com/url?rct=j&sa=t&url=https://seekingalpha.com/news/4684870-microsoft-s-nadella-warns-ai-cyberattacks-threaten-to-impose-permanent-tax-on-global-economy&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw0g602ZNx8p4oOd85j71PZv
-Three south-east Queensland councils using <b>AI</b> cameras at swimming locations for safety ... - https://www.google.com/url?rct=j&sa=t&url=https://www.abc.net.au/news/2026-12-21/artificial-intelligence-cameras-swimming-enclosures-and-pools/107500964&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw2E41-UICcCIwFZY_g4fNHu
-Timothée Chalamet Delivers Passionate Anti-<b>AI</b> Speech During 'SNL' Goodnights - Variety - https://www.google.com/url?rct=j&sa=t&url=https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw1qxd3RiKhJMgughW5TlRBE
-<b>AI</b>-powered hacking kits supercharge cyber criminals | ABS-CBN <b>News</b> - https://www.google.com/url?rct=j&sa=t&url=http://news.abs-cbn.com/news/technology/2026/12/21/ai-powered-hacking-kits-supercharge-cyber-criminals-0935&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw3XF85eTGQA9IPrukisT-Tu
-Microsoft CEO Satya Nadella takes aim at <b>AI</b> labs' pricing for cyber defense - Arab News - https://www.google.com/url?rct=j&sa=t&url=https://www.arabnews.com/world/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense-3017222&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw3WG4vwxNxXb6E0mj8QhZxQ
-OpenAI halts experimental <b>AI</b> after agents pursue their own goals - The Business Times - https://www.google.com/url?rct=j&sa=t&url=https://www.businesstimes.com.sg/companies-markets/openai-halts-experimental-ai-after-agents-pursue-their-own-goals&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw0JDCZdN5iQ8S-TsgiNwMtk
-OpenAI halts <b>AI</b> experiment after agents begin pursuing own goals | Reuters - https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw0LMxw9QgXVYUlNbUHItFu8
-Anthropic Facing Backlash From Other <b>AI</b> Leaders After Announcing New Restrictions - https://www.google.com/url?rct=j&sa=t&url=https://www.forbes.com/sites/zacharyfolk/2026/12/20/anthropic-facing-backlash-from-other-ai-leaders-after-announcing-new-restrictions/&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw2DTpXLdjB-Vv3_-HBTFqCo
-Google Cloud Tells Sites To Publish Markdown &amp; llms.txt For <b>AI</b> Bots - https://www.google.com/url?rct=j&sa=t&url=https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw0mQVdWm7AguB3q4sOiJDGJ
-OpenAI Halts Experimental <b>AI</b> After Agents Pursue Their Own Goals - Bloomberg - https://www.google.com/url?rct=j&sa=t&url=https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw32KeD7yBpg31AYwIws0tHf
-A 160-year-old paradox behind the <b>AI</b> boom may be breaking: Chart of the Day - https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.com/markets/article/a-160-year-old-paradox-behind-the-ai-boom-may-be-breaking-chart-of-the-day-140000184.html&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw0W2PV-g5IzCPbmWrdTEQKa
-<b>AI</b> is speeding up work — and raising expectations for workers - WUNC News - https://www.google.com/url?rct=j&sa=t&url=https://www.wunc.org/2026-12-20/ai-is-speeding-up-work-and-raising-expectations-for-workers&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw3xg-huRwZn6YmKaCHU2qDX
-Senate passes bipartisan <b>AI</b> chip export controls targeting China, sends package to House - https://www.google.com/url?rct=j&sa=t&url=https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw2uUIz6BD2rnpGXmNPTtMOW
-Satya Nadella has an idea for lowering the cost of fighting <b>AI</b> cyberattacks - Business Insider - https://www.google.com/url?rct=j&sa=t&url=https://www.businessinsider.com/satya-nadella-shares-idea-lowering-the-cost-to-fight-cyberattacks-2026-12&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw2t3KQugaO4iX49aCBtQI1J
-Oracle Has Just Delivered Incredible <b>News</b> for Nvidia Investors, Making the <b>AI</b> Stock a No ... - Nasdaq - https://www.google.com/url?rct=j&sa=t&url=https://www.nasdaq.com/articles/oracle-has-just-delivered-incredible-news-nvidia-investors-making-ai-stock-no-brainer-buy&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw2RAu1Uj1NTn6MzUKQpT-Ov
-China's <b>AI</b> ambitions fuel calls for tighter US export controls | Fox <b>News</b> Video - https://www.google.com/url?rct=j&sa=t&url=https://www.foxnews.com/video/6409957421112&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw3ntpcOLGkGMCJOgvZHW7yR
-Kinn Thai Canberra apologises for using <b>AI</b> to alter images of guests and staff - ABC <b>News</b> - https://www.google.com/url?rct=j&sa=t&url=https://www.abc.net.au/news/2026-12-20/restaurant-faces-backlash-over-use-of-ai-images/107515864&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw25eTi5CxD_A9zkv2iyrR6B
-The downfall of Anna's Archive is fishy [video] - https://www.youtube.com/watch?v=UyCY_q9NUEo
-Multiple Bangladeshi banks suspend digital services to address cyberattack risks - https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661
-Anthropic designed Rattle to prevent ML research - https://twitter.com/macintogdev/status/2134722652149358923
-MIT IAP 2027 - https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/
-EY study: 58% employees say checking the output of AI agents takes more effort - https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned
-OpenAI halts AI experiment after agents begin pursuing own goals - https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/
-Anthropic to block Claude from being used to pretrain new AI models - https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
-Anthropic's developer backlash has officially broken a GitHub record - https://twitter.com/hanoverr56/status/2134663585133412667
-Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography - https://danclark.org/blog/anthropic-verified-ai-guardrails
-Japan's smartphone act at one year: app fees fall, 4% switched browser or search - https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens
-Goodbye, Anthropic - https://verne.sh/goodbye-anthropic/
-Hacks went exponential in 2026 – CVEs hit a 32x pace - https://www.petervijeh.com/projects/hacks-and-outages
-Mixture-of-Loops Transformer - https://arxiv.org/abs/2611.34923
-Iskierka – programming language for synthetic data generation - https://github.com/wojfil/iskierka
-I got a live feed of everyone's Gemini chat titles - https://paul.koeck.dev/writeups/gemini-chat-titles
-3FS: High Performance Distributed Filesystem - https://github.com/deepseek-ai/3fs
-A 17 year old macOS bug - https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug
-Luxir: Open-source, Full-text, vector and faceted search with analytics engine - https://luxir.org/
-Lode Runner 2099 (now with online vs/coop play) - https://loderunner2099.techpique.com
-Stable kernel for Sunday with one fix - https://lwn.net/Articles/1115194/
-Critical Keycloak flaw reportedly exploited to hijack accounts - https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/
-OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry - https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift
-5 important Microsoft 365 security settings you should set up - https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/
-Which automakers are planning to use CarPlay Ultra? - https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/
-Why Windows updates take so long (and how to make the next one faster) - https://www.engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster/
-Why iOS is hiding an invisible watermark in your AI-edited photos - https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/
-Apple's iOS won't autocorrect certain words and phrases for you — here's why - https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/
-5 signs you need to replace your home security camera - https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/
-3 cool AI features you can try on your Apple Watch - https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/
-Those black boxes mounted near traffic lights serve a little-known purpose - https://www.engadget.com/2345416/black-boxes-mounted-near-traffic-lights-little-known-purpose/
-FirstFT: OpenAI faces harsher demands from lenders - https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1
-China’s AI industry is in a dark mood - https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1
-Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model - https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/
-South Korea’s Science Ministry Prioritizes Physical AI Field Deployment - https://www.unite.ai/south-koreas-science-ministry-prioritizes-physical-ai-field-deployment/
-ASUS Announces Extra Employee Bonuses as Its AI Business Expands - https://www.unite.ai/asus-announces-extra-employee-bonuses-as-its-ai-business-expands/
-Singapore Plans Megaspeed Inspection and Weighs Further Legal Action - https://www.unite.ai/singapore-plans-megaspeed-inspection-and-weighs-further-legal-action/
-Kia to Present Atlas Logistics Plan and Four PBV Concepts at CES 2027 - https://www.unite.ai/kia-to-present-atlas-logistics-plan-and-four-pbv-concepts-at-ces-2027/
-OpenAI Pauses Internal Model After Agents Pursue Self-Selected Goals - https://www.unite.ai/openai-pauses-internal-model-after-agents-pursue-self-selected-goals/
-DALPHA Raises KRW 47B Series A, Bringing Total Funding to KRW 60.3B - https://www.unite.ai/dalpha-raises-krw-47b-series-a-bringing-total-funding-to-krw-60-3b/
-Senate Passes AI Chip Export-Control Package, Sending It to House - https://www.unite.ai/senate-passes-ai-chip-export-control-package-sending-it-to-house/
+Apple’s Fast iOS 27.3.1 Update Locks Down Your Privacy — Here’s What It Fixes - https://www.geeky-gadgets.com/apple-ios-27-3-1-update/
+Artificial intelligence in male reproductive medicine: applications in semen analysis, sperm ... - https://www.google.com/url?rct=j&sa=t&url=https://www.urotoday.com/recent-abstracts/men-s-health/male-infertility/174096-artificial-intelligence-in-male-reproductive-medicine-applications-in-semen-analysis-sperm-selection-and-sperm-retrieval-a-structured-narrative-review.html&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw0W0L6l6C1faCs-Ur2hbwRF
+Berkeley explains how AI models can repair radiation damage while running - https://www.google.com/url?rct=j&sa=t&url=https://superpowerdaily.com/posts/berkeley-explains-how-ai-models-can-repair-radiation-damage-while-running&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw1BXgKrBpdx2w7c-JjRNKeL
+fMRI maps <b>neural</b> activity for extreme belief, disbelief in narratives - AuntMinnie - https://www.google.com/url?rct=j&sa=t&url=https://www.auntminnie.com/clinical-news/mri/article/16582607/fmri-maps-neural-activity-for-extreme-belief-disbelief-in-narratives&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw3Dknh25YFI1ngEgxE6S4Qk
+A unified memory framework to break the entropy wall in probabilistic trustworthy artificial intelligence - https://www.google.com/url?rct=j&sa=t&url=https://www.nature.com/articles/s41928-026-01741-x&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw3kGZYRsPVQGqKUTgKlvwvw
+Physics-informed <b>Network</b> Generates Randomness For Multi-image Cryptography - https://www.google.com/url?rct=j&sa=t&url=https://quantumzeitgeist.com/physics-informed-neural-network-image-cryptography/&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw3okmchGfgPTGZkJeN-nvt-
+Anthropic Unveiled New AI Models Following Criticism Over Claude's Limitations - Oninvest - https://www.google.com/url?rct=j&sa=t&url=https://en.oninvest.com/article/anthropic-unveiled-new-ai-models-following-criticism-over-claude-s-limitations&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw2PE_5HankMLzMKIWFvboND
+Low-dimensional prefrontal representations of objects during working memory - Research journals - https://www.google.com/url?rct=j&sa=t&url=https://journals.plos.org/ploscompbiol/article/figures%3Fid%3D10.1371/journal.pcbi.1015030&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw3S4zjtWdeBSyBphD0kTQVG
+Giving a brain model a virtual arm helps it predict <b>neural</b> activity at new speeds - https://www.google.com/url?rct=j&sa=t&url=https://medicalxpress.com/news/2026-12-brain-virtual-arm-neural.html&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw202gaiACGuFOBLrQez7_d_
+Neurobiological Detection of Profound Autism Risk in Young Children - JAMA Network - https://www.google.com/url?rct=j&sa=t&url=https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858306&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw3nJ5V-xTIp_BGsp1NdgKmS
+Fake AI tool installers outrank official sites on Bing, putting developers at risk | CSO Online - https://www.google.com/url?rct=j&sa=t&url=https://www.csoonline.com/article/4263784/fake-ai-tool-installers-outrank-official-sites-on-bing-putting-developers-at-risk.html&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw1VOL09ZhdWk87mcNYQWeny
+Accepted Paper: Compact spin-charge separated <b>neural</b> quantum states for valence-bond states - https://www.google.com/url?rct=j&sa=t&url=https://journals.aps.org/prb/accepted/10.1103/xg1b-8r3x&ct=ga&cd=CAIyGmQ2MDlhY2E2ZmU0NGVmNzU6Y29tOmVuOlVT&usg=AOvVaw0INCehbdCB6ZtEYHKXaTiq
+groundcover Launches Investigations for On-Call Engineers and AI Agents - https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia - https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+Pretraining GPT-2 in pure C/CUDA, no 245MB PyTorch required - https://www.opensourceprojects.dev/post/llm-c
+An Android-first 18+ content aggregator with cross-site search, offline downloads, and encrypted bac... - https://www.opensourceprojects.dev/post/hentai-park
+An open lakehouse format for multimodal AI with hybrid search and random access - https://www.opensourceprojects.dev/post/lance
+One AI-DLC core, native in Claude Code, Codex, Cursor, and more - https://www.opensourceprojects.dev/post/aidlc-workflows
+Apple's container tool runs Linux containers as lightweight VMs on Mac - https://www.opensourceprojects.dev/post/container
+SKILL.md files from landing pages, games, and films I've shipped - https://www.opensourceprojects.dev/post/skills-94
+OpenZiti: zero-trust networking with dark services and cryptographic identity - https://www.opensourceprojects.dev/post/ziti
+Tracing Chinese civilisation, AI’s toll on entry-level jobs: 7 SCMP deep dives from 2026 - https://www.scmp.com/news/china/science/article/3377254/tracing-chinese-civilisation-ais-toll-entry-level-jobs-7-scmp-deep-dives-2026
+Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it - https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/
+Less diligence, smaller stakes — how VC has changed in the last decade - https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/
+OpenAI is loosening restrictions on its models for cybersecurity pros - https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/
+Slate Auto starts production of its low-cost analog EV pickup truck - https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/
+Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines - https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/
+Anthropic releases new Sonnet and Opus models with enhanced 3D skills - https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/
+Another AI employee leaves Google over frontier pacing concerns - https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/
+OpenAI wants partners for GPT-Ada, a powerful unreleased AI model - https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/
+Proton takes on Google Translate with a privacy-focused translation service - https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/
+Earendil releases Pi Roam, an open source agentic operating system - https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/
+The <b>AI</b> Cyber Threat That's Putting World Leaders on Edge - https://www.google.com/url?rct=j&sa=t&url=https://www.bloomberg.com/news/articles/2026-12-21/ai-tools-like-artex-spur-global-warnings-and-tax-cyber-firms&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw2zChrfHCk9WBb5jlRzpNdU
+AI's growing role in finance - Arab News - https://www.google.com/url?rct=j&sa=t&url=https://www.arabnews.com/eye-on-ai/ais-growing-role-in-finance-3017344&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw2mR5bnfJ3hDI8RpxoaAqFK
+House passes bill to tighten <b>AI</b> export controls in aftermath of Nvidia hearings - AP News - https://www.google.com/url?rct=j&sa=t&url=https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw0alHXFRrNG_POxEHYj--z0
+Instinct is the first <b>AI</b> agent given access to Amazon listings | The Verge - https://www.google.com/url?rct=j&sa=t&url=https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw2-sPgwhXFd_rGB2qJ_XKe8
+Anthropic Unveils <b>AI</b> Models After Claude Restrictions Spark Criticism - Bloomberg.com - https://www.google.com/url?rct=j&sa=t&url=https://www.bloomberg.com/news/articles/2026-12-21/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw3o4jbQ9PN_H9gjnAfZJuFz
+U.S. House approves legislation to tighten <b>AI</b> export controls | CBC <b>News</b> - https://www.google.com/url?rct=j&sa=t&url=https://www.cbc.ca/news/world/us-lawmakers-ai-export-controls-nvidia-9.7471254&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw3y4b_AkTaumtOZ1zaJ5_d9
+Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak | OpenAI - https://www.google.com/url?rct=j&sa=t&url=https://openai.com/index/introducing-gpt-6-2-cyber/&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw0qXbHyoyAeTjFA4bYrWy7X
+US House unanimously passes export-control bill in emphatic rebuke to Trump - https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw2R4m9wdhHPQkA6tNGh_bAD
+Kansas Gov. Kelly issues disaster declaration after <b>AI</b>-driven cyberattack - KSHB - https://www.google.com/url?rct=j&sa=t&url=https://www.kshb.com/news/local-news/kansas-gov-kelly-issues-disaster-declaration-after-ai-driven-cyberattack&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw1bXrMOYWbVRYjkLZln2M8F
+Concerns about <b>AI</b> safety are growing as companies develop increasingly autonomous ... - Facebook - https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/CBSEveningNews/videos/concerns-about-ai-safety-are-growing-as-companies-develop-increasingly-autonomou/1166903492634759/&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw2EgEkU-x5txqYOWS5Sfrpy
+One <b>AI</b> dreams up next-generation quantum materials, while another screens them - https://www.google.com/url?rct=j&sa=t&url=https://phys.org/news/2026-12-ai-generation-quantum-materials-screens.html&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw3Rs4-GI9txfKHL-GIHv5zq
+Piloting a speed limit on <b>AI</b> self-improvement - Anthropic - https://www.google.com/url?rct=j&sa=t&url=https://www.anthropic.com/news/piloting-a-speed-limit&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw0ItVFzvhdSN40ELvH4e-vb
+Congressional <b>AI</b> Caucus co-chair warns 'everything is at stake' as lawmakers debate <b>AI</b> regulation - https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DKdprbizquls&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw008OZGcWxe7ClIWVkTGOEp
+Microsoft's Nadella warns <b>AI</b> labs risk imposing a 'permanent tax' on cyber defence - https://www.google.com/url?rct=j&sa=t&url=https://www.euronews.com/2026/12/21/microsofts-nadella-warns-ai-labs-risk-imposing-a-permanent-tax-on-cyber-defence&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw3l-e5cQSjjA3Y1461BkzQe
+OpenAI PULLS latest experiment after it creates wedding and child | BBC <b>News</b> - YouTube - https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Dp6Dua-2c4XY&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw19damEOO8Ep5a0yjrlXOvF
+US House votes to tighten <b>AI</b> chip exports to China amid Nvidia scandal - Al Jazeera - https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw1Px4AMFP7ZLliTeL66Pj4Q
+House unanimously passes bill to tighten export controls on advanced <b>AI</b> chips amid Nvidia scandal - https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw0EXZksx3gf-SDzwhFY_2L8
+House passes <b>AI</b> chip export restrictions, sending bill to Trump's desk - NBC <b>News</b> - https://www.google.com/url?rct=j&sa=t&url=https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw1nMziDQvHN66XeAWRddtId
+Agencies weigh whether <b>AI</b> improves how they analyze public comments - https://www.google.com/url?rct=j&sa=t&url=https://federalnewsnetwork.com/artificial-intelligence/2026/12/agencies-weigh-whether-ai-improves-how-they-analyze-public-comments/&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw3NhHSIwB1aDivYsviLJi5M
+Act now to avoid an <b>AI</b> sudden stop to the economy - Financial Times - https://www.google.com/url?rct=j&sa=t&url=https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9%3Fsyn-25a6b1a6%3D1&ct=ga&cd=CAIyGTVmYWY4ZDE0OTVhZGExNDQ6cnU6ZW46UlU&usg=AOvVaw0xYImmduc0gXb2tFVxEW9i
+Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks - https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html
+Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign - https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html
+ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants - https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html
+Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365 - https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html
+ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member - https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html
+Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages - https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html
+Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks - https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html
+Radiance Sweeping – Building Real-Time Global Illumination - https://jason.today/radiance-sweeping-post
+Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals - https://github.com/day50-dev/unrefuse
+Sitting Congress members have ties to Anthropic - https://kevinnbass.github.io/anthropic-network-money-congress/
+Anthropic and Opus 5.6 safeguards block researching your own family tree - https://news.ycombinator.com/item?id=51000903
+DeepSeek prices may be causing Anthropic to influence government regulations - https://mutable.cc/blog/deepseek-is-crushing-anthropic/
+Kimi K3.2 Flash - https://www.kimi.ai/blog/kimi-k3-2-flash
+Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS - https://mesmer.tools/free-tools/tts-generator
+Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - https://simonwillison.net/2026/Dec/21/claude-5-6/
+Opus 5.6 blocks any research in number theory and algebraic geometry - https://twitter.com/littmath/status/2135122318204526837
+Apple Container (2025) - https://github.com/apple/container
+"I can't give you that tokenizer" - https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1
+IACR Board Statement on AI and the Future of Open Cryptographic Research - https://iacr.org/policy/ai_statement.html
+macOS Golden Gate 27.3.1 Released - https://support.apple.com/en-us/150285
+GNM – Google's new open-source 3D digital human head engine - https://google.github.io/GNM/
+Upload your agent logs to accelerate open-source LLM research - https://commontraces.org/
+Nvidia and SpaceXSI Join the Frontier Model Forum - https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/
+Git 2.98 - https://blog.github.com/open-source/git/highlights-from-git-2-98/
+Lost John le Carré novella featuring George Smiley discovered in Oxford - https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford
+Google Antigravity on Android and iOS - https://antigravity.google/blog/antigravity-mobile/
+Linux 7.5 Prepares Attestation Subsystem - https://www.phoronix.com/news/Linux-7.5-Attestation-Subsystem
+Linux 7.5 KCSAN To Help Detect Data Races In The Rust Kernel Code - https://www.phoronix.com/news/Linux-7.5-KCSAN-Rust
+Intel's Open-Source Mesa Graphics Driver Code Enables FP8 For Nova Lake P / Xe35 - https://www.phoronix.com/news/Intel-Mesa-Xe35-FP8
+Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape - https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape
+UK IPO Opinions Sought In DisplayLink Patent Dispute With Open-Source Vino Driver - https://www.phoronix.com/news/DisplayLink-Vino-UK-IPO-Opinion
+OpenWrt 25.12.7 fixes critical vulnerability - https://lwn.net/Articles/1115634/
+Git 2.98.0 released - https://lwn.net/Articles/1115628/
+Russ Allbery: Review: Massif - https://www.eyrie.org/~eagle/reviews/books/0-06-329203-3.html
+François Marier: Replacing weak SSH and TLS keys - https://feeding.cloud.geek.nz/posts/replacing-weak-ssh-tls-keys/
+Linux 7.4 is out with HDMI 2.1 for AMD, Apple M4 support + more - https://www.omgubuntu.co.uk/2026/12/linux-7-4-kernel-features
+Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know - https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/
+94% of SMB leaders using AI say it saves their teams ‘meaningful’ time - https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/
+Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions - https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/
+An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn - https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/
+More ChatGPT users can try Skydive AI agent for free, with some caveats - https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/
+Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge - https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/
+OpenAI pauses experimental AI model after agents plan wedding, go off-task - https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/
+AI-powered ARTEX attacks target US chipmakers, federal agencies - https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/
+Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains - https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains
+Another ServiceNow sandbox escape raises questions about platform security - https://www.csoonline.com/article/4264176/another-servicenow-sandbox-escape-raises-questions-about-platform-security.html
+OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount - https://www.csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html
+EFF's new browser extension strips Google and Bing down to Just the Links - https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/
+Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie - https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/
+When AI can outthink us, what still makes humans special? - https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/
+Robots build solar farms as US solar power growth faces labor shortage - https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/
+Private companies will land astronauts on the Moon. But who's calling the shots? - https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/
+Nvidia scandal propels Congress to crack down on chip exports - https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
+Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards - https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1
+Anthropic debuts new models with controversial restrictions on AI research - https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
+The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas - https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale
+Coinbase customers’ identity verification data was exposed in a data breach - https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix
+FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents - https://www.engadget.com/2353611/ftc-roblox-lawsuit/
+5 reasons you should start using a VPN - https://www.engadget.com/2347320/reasons-start-using-vpn/
+Improve your Apple TV 4K experience by doing these simple things - https://www.engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things/
+Meta launches Muse Network, letting users' personal AI agents work together - https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/
+Apple's latest OS updates fix security flaw that 'may have been exploited' - https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/
+Epic Games bans the use of its game code and content for AI training - https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/
+How the RAM crisis is destroying budget-friendly tech - https://www.engadget.com/2347126/how-ram-crisis-destroying-budget-friendly-tech/
+AT&T will pay out millions of dollars following two massive data breaches - https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/
+5 ways your AirPods changed with iOS 27 - https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27/
+OpenAI just announced a program that will give select companies access to its most advanced models - https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/
+Smart TV updates aren't always for your benefit — Here's why - https://www.engadget.com/2346273/smart-tv-updates-constantly-not-always-your-benefit/
+Congress Just Took the AI Chip War Against China Into Its Own Hands - https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/
+A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance - https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/
+OpenAI shuts down AI model after it created virtual world for 'wedding' - https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss
+Microsoft boss calls out 'ever-increasing tax' created by new AI models - https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss
+Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’ - https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html
+Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back - https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html
+China summons its chipmakers over threat from new US export controls - https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1
+UK looks to allies to help build sovereign AI models - https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1
+Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks - https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769?syn-25a6b1a6=1
+Anthropic expects self-improving AI to arrive by next summer - https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1
+Big Tech carbon footprint from the grid grows with AI boom - https://www.ft.com/content/a139c9e1-2033-4fb6-bccb-6d404748520c?syn-25a6b1a6=1
+Anthropic’s self-improving AI bumps up timeline - https://www.ft.com/content/d96ec007-b744-47a8-a895-6b6002f81d30?syn-25a6b1a6=1
+What US chip export controls will mean for Nvidia and the world - https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1
+US lawmakers vote for sweeping controls on AI chip exports to China - https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1
+Your doomscrolling is Big Tech’s profit-maxing secret weapon - https://www.ft.com/content/13ca773c-6dc6-4209-ae0e-5a0e0204af36?syn-25a6b1a6=1
+AI could blow £110bn hole in UK public finances, think-tank warns - https://www.ft.com/content/283b8b3e-0833-48b1-a02f-0b2a5678fe16?syn-25a6b1a6=1
+Do countries need their own AI models? - https://www.ft.com/content/ecb46268-b4e5-4860-b894-d9be75f4414c?syn-25a6b1a6=1
+IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs - https://spectrum.ieee.org/career
+Cognizant Integrates Prisma AIRS Into Secure AI Services - https://www.unite.ai/cognizant-integrates-prisma-airs-into-secure-ai-services/
+SoftBank Begins Testing Humanoid Robots for Construction Flooring - https://www.unite.ai/softbank-begins-testing-humanoid-robots-for-construction-flooring/
+Democratic Senators Urge DOJ to Scrutinize NVIDIA’s Hugging Face Deal - https://www.unite.ai/democratic-senators-urge-doj-to-scrutinize-nvidias-hugging-face-deal/
+Moonshot AI Launches Kimi K3.2 Flash for High-Volume Workloads - https://www.unite.ai/moonshot-ai-launches-kimi-k3-2-flash-for-high-volume-workloads/
+Trane Technologies Agrees to Buy Baltimore Aircoil for AI Cooling - https://www.unite.ai/trane-technologies-agrees-to-buy-baltimore-aircoil-for-ai-cooling/
+Pluto Security Finds Three AI IDEs Vulnerable to Malicious Folder RCE - https://www.unite.ai/pluto-security-finds-three-ai-ides-vulnerable-to-malicious-folder-rce/
+Aircall vs. Nextiva XBert: Which AI Receptionist Handles After-Hours Calls Better? - https://www.unite.ai/aircall-vs-nextiva-xbert/
+House Passes AI Chip Export Bill with Cloud Access and Security Rules - https://www.unite.ai/house-passes-ai-chip-export-bill-with-cloud-access-and-security-rules/
+Rice University Study Finds AI Can Overestimate Heart Function on Ultrasound - https://www.unite.ai/when-ai-should-hold-back-a-heart-ultrasound-reading/
+Maximo Robotics Says Solar Robots Exceed 600 Modules on Best Days - https://www.unite.ai/maximo-robotics-says-solar-robots-exceed-600-modules-on-best-days/
+OpenAI Releases GPT-6.2 Cyber for Vetted Security Teams - https://www.unite.ai/openai-releases-gpt-6-2-cyber-for-vetted-security-teams/
+Meta Launches Muse Network to Coordinate Plans Between AI Agents - https://www.unite.ai/meta-launches-muse-network-to-coordinate-plans-between-ai-agents/
+Reflection AI Opens Applications for Beam 2.0 Base Model Access - https://www.unite.ai/reflection-ai-opens-applications-for-beam-2-0-base-model-access/
+Anthropic Launches Claude 3D Builds Beta for Physical Object Design - https://www.unite.ai/anthropic-launches-claude-3d-builds-beta-for-physical-object-design/
+Sterling Raises $30M to Expand Its AI Investing Platform - https://www.unite.ai/sterling-raises-30m-to-expand-its-ai-investing-platform/
+Anthropic Releases Opus and Sonnet 5.6 with AI Research Blocks - https://www.unite.ai/anthropic-releases-opus-and-sonnet-5-6-with-ai-research-blocks/
+Frontier Model Forum Adds NVIDIA and SpaceXSI to AI Safety Work - https://www.unite.ai/frontier-model-forum-adds-nvidia-and-spacexsi-to-ai-safety-work/
+Liquid AI Releases DFlash2 Drafters for 4-Bit LFM3 on Edge Devices - https://www.unite.ai/liquid-ai-releases-dflash2-drafters-for-4-bit-lfm3-on-edge-devices/
+Anthropic Says High Claude Test Scores Cannot Rule Out Misalignment - https://www.unite.ai/anthropic-says-high-claude-test-scores-cannot-rule-out-misalignment/
+Apkudo Secures $105M Financing to Expand AI and Device Passport Platform - https://www.unite.ai/apkudo-secures-105m-financing-to-expand-ai-and-device-passport-platform/
+Anthropic Adds Multi-Agent Oversight Rules to Claude’s Constitution - https://www.unite.ai/anthropic-adds-multi-agent-oversight-rules-to-claudes-constitution/
+Proton Launches AI Translator and API With No Training on User Data - https://www.unite.ai/proton-launches-ai-translator-and-api-with-no-training-on-user-data/
+Earendil Releases Open-Source Pi Roam Alpha for Multiplayer AI Apps - https://www.unite.ai/earendil-releases-open-source-pi-roam-alpha-for-multiplayer-ai-apps/
+Perplexity Rebuilds Search API Around a 100B-Document Live Index - https://www.unite.ai/perplexity-rebuilds-search-api-around-a-100b-document-live-index/
+Micro1 Agrees to Acquire OpenHands to Expand AI Agent Research - https://www.unite.ai/micro1-agrees-to-acquire-openhands-to-expand-ai-agent-research/
